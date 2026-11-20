@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+<!-- AGENT-MEMORY:BEGIN -->
+- Keep Shopify catalog access, product types, and Storefront API operations in a shared frontend-safe module; keep persisted Shopify cart state in a dedicated Zustand store so pages share real catalog and checkout behavior.
+<!-- AGENT-MEMORY:END -->
